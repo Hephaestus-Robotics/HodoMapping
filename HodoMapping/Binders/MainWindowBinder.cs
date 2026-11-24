@@ -1,4 +1,4 @@
-﻿namespace HodoMapper.Binders;
+﻿namespace HodoMapping.Binders;
 
 public partial class MainWindowBinder : BinderBase
 {

@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace HodoMapper.Binders;
+namespace HodoMapping.Binders;
 
 public class BinderBase : ObservableObject
 {

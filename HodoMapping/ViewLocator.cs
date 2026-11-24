@@ -1,9 +1,9 @@
 using System;
 using Avalonia.Controls;
 using Avalonia.Controls.Templates;
-using HodoMapper.Binders;
+using HodoMapping.Binders;
 
-namespace HodoMapper;
+namespace HodoMapping;
 
 public class ViewLocator : IDataTemplate
 {

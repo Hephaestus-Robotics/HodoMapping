@@ -1,6 +1,6 @@
 using Avalonia.Controls;
 
-namespace HodoMapper.Views;
+namespace HodoMapping.Views;
 
 public partial class MainWindow : Window
 {

@@ -4,10 +4,10 @@ using Avalonia.Data.Core;
 using Avalonia.Data.Core.Plugins;
 using System.Linq;
 using Avalonia.Markup.Xaml;
-using HodoMapper.Binders;
-using HodoMapper.Views;
+using HodoMapping.Binders;
+using HodoMapping.Views;
 
-namespace HodoMapper;
+namespace HodoMapping;
 
 public partial class App : Application
 {

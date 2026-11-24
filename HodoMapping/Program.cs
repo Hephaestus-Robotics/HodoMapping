@@ -1,7 +1,7 @@
 ﻿using Avalonia;
 using System;
 
-namespace HodoMapper;
+namespace HodoMapping;
 
 sealed class Program
 {
