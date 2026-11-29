@@ -1,5 +1,7 @@
-﻿using Avalonia;
-using System;
+﻿using System;
+using Avalonia;
+using Mori.Ros2Sharp;
+using Mori.Ros2Sharp.Msg;
 
 namespace HodoMapping;
 

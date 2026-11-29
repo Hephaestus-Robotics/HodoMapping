@@ -1,4 +1,8 @@
-﻿namespace ParaVeil;
+﻿using System;
+using Mori.Ros2Sharp;
+using Mori.Ros2Sharp.Msg;
+
+namespace ParaVeil;
 
 class Program
 {
